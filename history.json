@@ -24635,5 +24635,352 @@
     "side": "down"
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "picks": [
+   {
+    "sym": "DECK",
+    "score": 7,
+    "price": 83.42,
+    "side": "down"
+   },
+   {
+    "sym": "ACIC",
+    "score": 6,
+    "price": 10.13,
+    "side": "down"
+   },
+   {
+    "sym": "ADYEY",
+    "score": 6,
+    "price": 9.35,
+    "side": "down"
+   },
+   {
+    "sym": "AMSC",
+    "score": 6,
+    "price": 23.94,
+    "side": "up"
+   },
+   {
+    "sym": "CGAU",
+    "score": 6,
+    "price": 19.05,
+    "side": "down"
+   },
+   {
+    "sym": "CHA",
+    "score": 6,
+    "price": 10.95,
+    "side": "up"
+   },
+   {
+    "sym": "CRUS",
+    "score": 6,
+    "price": 116.62,
+    "side": "down"
+   },
+   {
+    "sym": "EVER",
+    "score": 6,
+    "price": 29.05,
+    "side": "up"
+   },
+   {
+    "sym": "LOGI",
+    "score": 6,
+    "price": 97.49,
+    "side": "down"
+   },
+   {
+    "sym": "LRN",
+    "score": 6,
+    "price": 77.77,
+    "side": "down"
+   },
+   {
+    "sym": "QTTB",
+    "score": 6,
+    "price": 10.36,
+    "side": "up"
+   },
+   {
+    "sym": "UPWK",
+    "score": 6,
+    "price": 7.84,
+    "side": "down"
+   },
+   {
+    "sym": "VIPS",
+    "score": 6,
+    "price": 12.66,
+    "side": "down"
+   },
+   {
+    "sym": "XP",
+    "score": 6,
+    "price": 17.37,
+    "side": "up"
+   },
+   {
+    "sym": "AOS",
+    "score": 5,
+    "price": 65.77,
+    "side": "down"
+   },
+   {
+    "sym": "AU",
+    "score": 5,
+    "price": 79.38,
+    "side": "down"
+   },
+   {
+    "sym": "BLBD",
+    "score": 5,
+    "price": 55.83,
+    "side": "down"
+   },
+   {
+    "sym": "CARG",
+    "score": 5,
+    "price": 32.37,
+    "side": "down"
+   },
+   {
+    "sym": "EBCOY",
+    "score": 5,
+    "price": 10.65,
+    "side": "up"
+   },
+   {
+    "sym": "EEFT",
+    "score": 5,
+    "price": 69.42,
+    "side": "down"
+   },
+   {
+    "sym": "EME",
+    "score": 5,
+    "price": 651.15,
+    "side": "up"
+   },
+   {
+    "sym": "FJIKY",
+    "score": 5,
+    "price": 7.49,
+    "side": "up"
+   },
+   {
+    "sym": "FN",
+    "score": 5,
+    "price": 326.07,
+    "side": "up"
+   },
+   {
+    "sym": "KFY",
+    "score": 5,
+    "price": 72.59,
+    "side": "down"
+   },
+   {
+    "sym": "LRCX",
+    "score": 5,
+    "price": 198.08,
+    "side": "up"
+   },
+   {
+    "sym": "LULU",
+    "score": 5,
+    "price": 101.06,
+    "side": "down"
+   },
+   {
+    "sym": "MOMO",
+    "score": 5,
+    "price": 4.23,
+    "side": "down"
+   },
+   {
+    "sym": "NRDS",
+    "score": 5,
+    "price": 8.03,
+    "side": "down"
+   },
+   {
+    "sym": "OBX",
+    "score": 5,
+    "price": 16.15,
+    "side": "up"
+   },
+   {
+    "sym": "PAYC",
+    "score": 5,
+    "price": 239.51,
+    "side": "down"
+   },
+   {
+    "sym": "PEGA",
+    "score": 5,
+    "price": 29.33,
+    "side": "down"
+   },
+   {
+    "sym": "PLMR",
+    "score": 5,
+    "price": 163.96,
+    "side": "down"
+   },
+   {
+    "sym": "PLTR",
+    "score": 5,
+    "price": 168.39,
+    "side": "down"
+   },
+   {
+    "sym": "RLI",
+    "score": 5,
+    "price": 67.26,
+    "side": "down"
+   },
+   {
+    "sym": "ROST",
+    "score": 5,
+    "price": 216.51,
+    "side": "down"
+   },
+   {
+    "sym": "RVLV",
+    "score": 5,
+    "price": 19.19,
+    "side": "down"
+   },
+   {
+    "sym": "WDC",
+    "score": 5,
+    "price": 321.63,
+    "side": "up"
+   },
+   {
+    "sym": "APPF",
+    "score": 4,
+    "price": 208.94,
+    "side": "down"
+   },
+   {
+    "sym": "BHF",
+    "score": 4,
+    "price": 40.13,
+    "side": "down"
+   },
+   {
+    "sym": "BMI",
+    "score": 4,
+    "price": 165.03,
+    "side": "down"
+   },
+   {
+    "sym": "COCO",
+    "score": 4,
+    "price": 59.29,
+    "side": "down"
+   },
+   {
+    "sym": "CPRT",
+    "score": 4,
+    "price": 31.95,
+    "side": "down"
+   },
+   {
+    "sym": "CXM",
+    "score": 4,
+    "price": 6.72,
+    "side": "down"
+   },
+   {
+    "sym": "DOCU",
+    "score": 4,
+    "price": 77.35,
+    "side": "down"
+   },
+   {
+    "sym": "FTNT",
+    "score": 4,
+    "price": 144.42,
+    "side": "up"
+   },
+   {
+    "sym": "IPGP",
+    "score": 4,
+    "price": 66.2,
+    "side": "up"
+   },
+   {
+    "sym": "KEYS",
+    "score": 4,
+    "price": 287.3,
+    "side": "up"
+   },
+   {
+    "sym": "KPLT",
+    "score": 4,
+    "price": 8.18,
+    "side": "down"
+   },
+   {
+    "sym": "OLED",
+    "score": 4,
+    "price": 82.1,
+    "side": "down"
+   },
+   {
+    "sym": "PHM",
+    "score": 4,
+    "price": 130.36,
+    "side": "down"
+   },
+   {
+    "sym": "RELY",
+    "score": 4,
+    "price": 22.4,
+    "side": "up"
+   },
+   {
+    "sym": "SAIQ",
+    "score": 4,
+    "price": 3.5,
+    "side": "up"
+   },
+   {
+    "sym": "SHOP",
+    "score": 4,
+    "price": 136.86,
+    "side": "down"
+   },
+   {
+    "sym": "SYF",
+    "score": 4,
+    "price": 68.2,
+    "side": "down"
+   },
+   {
+    "sym": "TTDKY",
+    "score": 4,
+    "price": 15.48,
+    "side": "up"
+   },
+   {
+    "sym": "UTHR",
+    "score": 4,
+    "price": 554.35,
+    "side": "down"
+   },
+   {
+    "sym": "VRTX",
+    "score": 4,
+    "price": 517.73,
+    "side": "down"
+   }
+  ]
  }
 ]
